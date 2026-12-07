@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Budget check</title>
+</head>
+<body>
+    <h1>Budget check</h1>
+
+    <script>
+        const budget = 50;
+        const invoer = prompt("Hoeveel kost het product dat je wilt kopen?");
+        const product = parseFloat(invoer);
+
+        if (isNaN(product)) {
+            alert("Voer alsjeblieft een geldig getal in.");
+        } else if (product <= budget) {
+            alert("Je hebt genoeg geld om het product te kopen!");
+        } else {
+            alert("Helaas, je hebt niet genoeg geld voor dit product.");
+        }
+    </script>
+</body>
+</html>
